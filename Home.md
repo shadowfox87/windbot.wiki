@@ -1,1 +1,1 @@
-Welcome to the windbot wiki!
+Welcome to the WindBot wiki!
